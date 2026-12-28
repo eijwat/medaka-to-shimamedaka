@@ -1,0 +1,116 @@
+{
+  "title": "From Medaka to Shima-medaka: Understanding living things through information (メダカからシマメダカまで：情報から生きものを解く試み)",
+  "upload_type": "other",
+  "version": "1.0",
+  "publication_date": "2026-12-28",
+  "creators": [
+    {
+      "name": "Watanabe, Eiji",
+      "affiliation": "National Institute for Basic Biology, Japan"
+    }
+  ],
+  "description": "<p>Water fleas, medaka, visual illusions, AI, and a virtual fish called Shima-medaka. From outside, 16 years of research may look like unrelated projects. But one question runs through them all: can we understand living things through information?</p><p>This is a picture story in Japanese and English (40 pages, plus 41 slides as PDF and PowerPoint with speaker notes). It begins by turning a water flea's swim into maths, tests brain models with illusions, and arrives at Shima-medaka, a virtual fish with an artificial whole brain. The approach is \"build it, use it, understand it\".</p><p>ミジンコ、メダカ、錯視、AI、そして仮想の魚シマメダカ。16年間の研究を貫く1つの問い「情報で生きものを理解できないか」を、絵で読む物語にしました（日本語・英語、全40ページ、スライド41枚つき）。</p><p>Read online: <a href=\"https://eijwat.github.io/medaka-to-shimamedaka/\">https://eijwat.github.io/medaka-to-shimamedaka/</a><br>Narrated video: <a href=\"https://youtu.be/jjvqbJ98_qU\">Japanese</a>, <a href=\"https://youtu.be/fqA0DjRE7hg\">English</a></p><p>Released under CC BY 4.0, except \"Rotating Snakes\", a work by Akiyoshi Kitaoka, and figures taken from papers, which follow the licence of each paper. Illustrations were drawn by program with Claude Code.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "mul",
+  "keywords": [
+    "medaka",
+    "Shima-medaka",
+    "visual illusion",
+    "predictive coding",
+    "artificial life",
+    "whole-brain model",
+    "water flea",
+    "biological motion",
+    "science communication",
+    "メダカ",
+    "錯視"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://eijwat.github.io/medaka-to-shimamedaka/",
+      "relation": "isVariantFormOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://youtu.be/jjvqbJ98_qU",
+      "relation": "isSupplementedBy",
+      "resource_type": "video"
+    },
+    {
+      "identifier": "https://youtu.be/fqA0DjRE7hg",
+      "relation": "isSupplementedBy",
+      "resource_type": "video"
+    },
+    {
+      "identifier": "https://youtu.be/i5fOdDVPUZs",
+      "relation": "isSupplementedBy",
+      "resource_type": "video"
+    },
+    {
+      "identifier": "10.1016/j.visres.2010.09.021",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/j.beproc.2010.06.019",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1038/srep00219",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/s10071-013-0687-y",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0175059",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.3389/fpsyg.2018.00345",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:2112.13243",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.1038/s41598-022-07438-3",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1002/jez.2595",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1038/s41598-026-57953-w",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:2612.02908",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:1605.08104",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.1016/j.visres.2023.108195",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}
