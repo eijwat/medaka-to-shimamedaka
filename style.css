@@ -97,3 +97,5 @@ figure:has(+.warn) img{max-height:max(160px,min(44vh,100vh - 560px))}
 }
 @media(min-width:761px) and (max-height:760px){.tank dl{gap:4px}.tank dd{font-size:26px}.tank dt{font-size:14px;line-height:1.4}.js section[id^=p]{padding-top:16px}figure{margin:14px 0}}
 .js details{scroll-margin-bottom:104px}
+.down{padding-top:56px;display:grid;gap:16px}.down h2{font-size:28px}.down p span{color:var(--mute);margin-left:.5em}
+.btn.quiet{background:#fff;color:var(--hot)}.btn.quiet:hover{background:var(--hot);color:#fff}

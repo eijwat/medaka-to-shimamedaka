@@ -38,6 +38,15 @@ The approach is "build it, use it, understand it". The story begins by turning a
 - [Growing Shima-medaka: from a body alone to a fish that lives its life (YouTube, 10 min)](https://youtu.be/i5fOdDVPUZs)
 - YouTube [@eijwat](https://www.youtube.com/@eijwat)
 
+## スライド / Slides
+
+全41枚、語りのノートつき（PowerPoint） / 41 slides; the PowerPoint files include speaker notes
+
+- [日本語 PDF](slides/medaka_to_shimamedaka_ja.pdf)
+- [日本語 PowerPoint](slides/medaka_to_shimamedaka_ja.pptx)
+- [English PDF](slides/medaka_to_shimamedaka_en.pdf)
+- [English PowerPoint](slides/medaka_to_shimamedaka_en.pptx)
+
 ## 参考文献 / References
 
 1. Watanabe E, Matsunaga W, Kitaoka A (2010) [Motion signals deflect relative positions of moving objects](https://doi.org/10.1016/j.visres.2010.09.021). Vision Research 50, 2381–2390
@@ -62,3 +71,13 @@ The approach is "build it, use it, understand it". The story begins by turning a
 「蛇の回転」は北岡明佳氏の作品です。論文から引用した図はCC BYのもので、使ったページに出典を書いています。そのほかの絵はClaude Codeがプログラムで描きました。
 
 "Rotating Snakes" is a work by Akiyoshi Kitaoka. Figures taken from papers are CC BY and are credited on the pages where they appear. All other illustrations were drawn by program with Claude Code.
+
+## 利用条件 / License
+
+この作品（文章、絵、動画、スライド）は[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)で公開しています。出典を書けば、だれでも自由に使えます。ただし「蛇の回転」は北岡明佳氏の作品です。論文から引用した図には、それぞれの論文の利用条件が適用されます。
+
+出典の書き方の例: 渡辺英治「メダカからシマメダカまで」2026年 https://eijwat.github.io/medaka-to-shimamedaka/
+
+This work (text, illustrations, video clips and slides) is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may use it freely with credit. "Rotating Snakes" remains the work of Akiyoshi Kitaoka, and figures taken from papers follow the licence of each paper.
+
+Suggested credit: Watanabe E (2026) From Medaka to Shima-medaka. https://eijwat.github.io/medaka-to-shimamedaka/
