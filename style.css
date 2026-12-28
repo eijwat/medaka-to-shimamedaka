@@ -30,8 +30,11 @@ button:hover,.btn:hover{background:#9A3412;border-color:#9A3412}
 h2 span,h3 span{color:var(--mute);font-size:.8em;margin-left:.4em}
 .by,.how{color:var(--mute);font-size:16px}
 .film{background:#fff}
-.film .in{display:grid;grid-template-columns:3fr 4fr;gap:36px;align-items:center;padding-top:48px;padding-bottom:48px}
-.film .in>div{display:grid;gap:12px}
+.film .in{display:grid;gap:26px;padding-top:48px;padding-bottom:48px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.pair .thumb{display:grid;gap:12px;align-content:start;font-weight:700}
+.more{display:grid;grid-template-columns:260px minmax(0,1fr);gap:28px;align-items:center;margin-top:14px}
+.more>div{display:grid;gap:8px}
 .film img{border-radius:12px;width:100%}
 .refs{padding-top:56px;padding-bottom:80px;display:grid;gap:18px}
 .refs h3{font-size:20px;margin-top:14px}
@@ -80,8 +83,8 @@ dialog ol{margin:0;padding:10px 22px 22px 60px}
 dialog li a{display:block;padding:7px 0;text-decoration:none;line-height:1.5}
 dialog a[aria-current]{font-weight:700;color:var(--hot)}
 @media(max-width:760px){
-.two,.film .in{grid-template-columns:minmax(0,1fr);gap:40px}
-.film .in{gap:22px}
+.two,.pair,.more{grid-template-columns:minmax(0,1fr);gap:40px}
+.pair,.more{gap:22px}
 .story header{gap:12px}.story header .name{visibility:hidden}
 .tank{grid-template-columns:minmax(0,1fr);gap:14px}.tank dl{grid-template-columns:repeat(3,1fr)}.tank dd{font-size:26px}.tank dt{font-size:14px;line-height:1.4}
 nav button{min-width:96px;padding:8px 18px}

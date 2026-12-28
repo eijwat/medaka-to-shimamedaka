@@ -34,6 +34,10 @@ The approach is "build it, use it, understand it". The story begins by turning a
 
 ## 動画 / Video
 
+[![メダカからシマメダカまで（語りと音楽つき、約9分）](img/film_ja.jpg)](https://youtu.be/jjvqbJ98_qU)
+
+- [メダカからシマメダカまで（語りと音楽つき、約9分）](https://youtu.be/jjvqbJ98_qU)
+- [From Medaka to Shima-medaka (narrated, 8 min)](https://youtu.be/fqA0DjRE7hg)
 - [シマメダカの成長｜身体だけの魚が「暮らす魚」になるまで（YouTube、10分）](https://youtu.be/i5fOdDVPUZs)
 - [Growing Shima-medaka: from a body alone to a fish that lives its life (YouTube, 10 min)](https://youtu.be/i5fOdDVPUZs)
 - YouTube [@eijwat](https://www.youtube.com/@eijwat)
