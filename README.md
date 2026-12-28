@@ -80,8 +80,8 @@ The approach is "build it, use it, understand it". The story begins by turning a
 
 この作品（文章、絵、動画、スライド）は[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)で公開しています。出典を書けば、だれでも自由に使えます。ただし「蛇の回転」は北岡明佳氏の作品です。論文から引用した図には、それぞれの論文の利用条件が適用されます。
 
-出典の書き方の例: 渡辺英治「メダカからシマメダカまで」2026年 https://eijwat.github.io/medaka-to-shimamedaka/
+出典の書き方の例: 渡辺英治「メダカからシマメダカまで」2026年 [https://doi.org/10.5281/zenodo.25708120](https://doi.org/10.5281/zenodo.25708120)
 
 This work (text, illustrations, video clips and slides) is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may use it freely with credit. "Rotating Snakes" remains the work of Akiyoshi Kitaoka, and figures taken from papers follow the licence of each paper.
 
-Suggested credit: Watanabe E (2026) From Medaka to Shima-medaka. https://eijwat.github.io/medaka-to-shimamedaka/
+Suggested credit: Watanabe E (2026) From Medaka to Shima-medaka. Zenodo. [https://doi.org/10.5281/zenodo.25708120](https://doi.org/10.5281/zenodo.25708120)

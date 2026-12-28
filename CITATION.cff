@@ -7,6 +7,7 @@ authors:
     affiliation: "National Institute for Basic Biology, Japan"
 version: "1.0"
 date-released: 2026-12-28
+doi: 10.5281/zenodo.25708120
 license: CC-BY-4.0
 url: "https://eijwat.github.io/medaka-to-shimamedaka/"
 repository-code: "https://github.com/eijwat/medaka-to-shimamedaka"
